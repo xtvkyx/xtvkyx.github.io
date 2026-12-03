@@ -8,7 +8,8 @@ Static files for `https://xtvkyx.github.io` (GitHub Pages, user site). No Fireba
   (not installed yet): the code, a copy button, an "Open Wahj" button (`wahj://invite/CODE`)
   and how to join.
 - `.nojekyll`: needed so GitHub Pages serves the `.well-known` folder.
-- `index.html`, `wahj-icon.png`: a simple home page.
+- `wahj-icon.png`: the icon on the invite page. `robots.txt`: not indexed by search engines.
+  No home page on purpose: this is only invite-link infrastructure, not a website.
 
 Publish: copy the contents of this folder to the root of a public repository named
 `xtvkyx.github.io` and enable GitHub Pages (Settings → Pages → Deploy from branch → main, /root).
